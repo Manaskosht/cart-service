@@ -1,8 +1,11 @@
 fastapi
 uvicorn[standard]
-redis
-httpx
-python-jose[cryptography]
-python-dotenv
+sqlalchemy[asyncio]
+asyncpg
 pydantic-settings
+pydantic[email]
+python-jose[cryptography]
+passlib[bcrypt]
+bcrypt==4.0.1
 slowapi
+python-dotenv
